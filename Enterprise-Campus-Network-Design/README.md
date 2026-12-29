@@ -259,24 +259,3 @@ A successful ping was performed from PC11 to the ISP.
 
 After completing the configurations, `write memory` was executed on the network devices to save the running configurations to startup configuration.
 
-## Technologies and Concepts Demonstrated
-
-- Three-Tier Campus Network Architecture
-- VLAN Configuration and Segmentation
-- 802.1Q Trunking
-- DTP Disabled on Trunk Links
-- Layer 3 Switching and Inter-VLAN Routing
-- HSRP Version 2 and Gateway Redundancy
-- HSRP Load Sharing Across VLANs
-- OSPF Dynamic Routing – Area 0
-- Default Route Advertisement
-- Centralized DHCP and DHCP Relay
-- Port Security with Sticky MAC Learning
-- DHCP Snooping and Trusted Ports
-- Network Connectivity Verification
-
-## Project Files
-
-- `3-tier.pkt` – Cisco Packet Tracer project file.
-- `README.md` – Project documentation.
-- `images/` – Screenshots documenting the topology, configurations, verification commands, and connectivity tests.
