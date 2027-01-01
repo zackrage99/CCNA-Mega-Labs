@@ -4,7 +4,7 @@ An IPv6 campus network with access, distribution and core layers, built in Cisco
 
 **Features:** VLANs, 802.1Q trunks, LACP EtherChannel, PVST+, HSRPv2 for IPv6, OSPFv3, IPv6 ACLs, Port Security, DNS and HTTP.
 
-![Topology](topology_without_port_numbers.png)
+![Topology](<images/topology_without_port_numbers.png>)
 
 <details>
 <summary>Topology with port numbers</summary>
