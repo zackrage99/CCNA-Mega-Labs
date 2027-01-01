@@ -1,4 +1,4 @@
-# Three-Tier Campus LAN (Cisco Packet Tracer)
+# Three-Tier Campus LAN
 
 An IPv6 campus network with access, distribution and core layers, built in Cisco Packet Tracer.
 
@@ -9,7 +9,7 @@ An IPv6 campus network with access, distribution and core layers, built in Cisco
 <details>
 <summary>Topology with port numbers</summary>
 
-![Topology with port numbers](images/topology_with_port_numbers.png)
+![Topology with port numbers](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/topology_with%20port%20numbers.png)
 
 </details>
 
@@ -227,35 +227,35 @@ show port-security
 
 **DSW1: show standby brief**
 
-![DSW1: show standby brief](images/show_stanbdy_brief_dsw1.png)
+![DSW1: show standby brief](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/show%20stanbdy%20brief%20dsw1.png)
 
 **DSW2: show standby brief**
 
-![DSW2: show standby brief](images/show_standby_brief_dsw2.png)
+![DSW2: show standby brief](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/show%20standby%20brief%20dsw2.png)
 
 ### EtherChannel, OSPFv3 and Port Security
 
 **DSW3: show etherchannel summary**
 
-![DSW3: show etherchannel summary](images/show_etherchannel_summary_dsw3.png)
+![DSW3: show etherchannel summary](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/show%20etherchannel%20summary%20dsw3.png)
 
 **CORE1: OSPFv3 neighbors**
 
-![CORE1: OSPFv3 neighbors](images/show_ipv6_ospf_neghibors_core_1.png)
+![CORE1: OSPFv3 neighbors](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/show%20ipv6%20ospf%20neghibors%20core%201.png)
 
 **ASW2: show port-security**
 
-![ASW2: show port-security](images/show_port_security_asw2.png)
+![ASW2: show port-security](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/show%20port%20security%20asw2.png)
 
 ### Connectivity and web server
 
 **PC1 pings PC12**
 
-![PC1 pings PC12](images/ping_pc1_to_pc12_success.png)
+![PC1 pings PC12](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/ping%20pc1%20to%20pc12%20success.png)
 
 **PC12 (VLAN 50) opens the web page**
 
-![PC12 (VLAN 50) opens the web page](images/vlan50_allowed_webserver.png)
+![PC12 (VLAN 50) opens the web page](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/vlan50%20allowed%20webserver.png)
 
 ### ACL tests
 
@@ -265,7 +265,7 @@ show port-security
 
 **VLAN 30 cannot open the web server**
 
-![VLAN 30 cannot open the web server](images/vlan30_cannot_access_webserver.png)
+![VLAN 30 cannot open the web server](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/vlan30%20cannot%20access%20webserver.png)
 
 **VLAN 50 cannot reach the ISP**
 
