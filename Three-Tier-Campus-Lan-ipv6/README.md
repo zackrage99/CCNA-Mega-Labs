@@ -9,6 +9,8 @@ An IPv6 campus network with access, distribution and core layers, built in Cisco
 <details>
 <summary>Topology with port numbers</summary>
 
+
+
 ![Topology with port numbers](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/topology_with%20port%20numbers.png)
 
 </details>
