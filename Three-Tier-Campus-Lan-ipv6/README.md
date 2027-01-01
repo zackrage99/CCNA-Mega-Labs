@@ -261,7 +261,7 @@ show port-security
 
 **VLAN 10 cannot reach VLAN 40**
 
-![VLAN 10 cannot reach VLAN 40](images/pc1_cannot_access_pc9_ping.png)
+![VLAN 10 cannot reach VLAN 40](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/pc1%20cannot%20access%20pc9%20ping.png)
 
 **VLAN 30 cannot open the web server**
 
@@ -269,8 +269,8 @@ show port-security
 
 **VLAN 50 cannot reach the ISP**
 
-![VLAN 50 cannot reach the ISP](images/pc11_cannot_access_isp_ping.png)
+![VLAN 50 cannot reach the ISP](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/pc11%20cannot%20access%20isp%20ping.png)
 
 **DSW6: IPv6 access list matches**
 
-![DSW6: IPv6 access list matches](images/dsw6_show_access_list.png)
+![DSW6: IPv6 access list matches](https://github.com/zackrage99/CCNA-Mega-Labs/blob/main/Three-Tier-Campus-Lan-ipv6/images/dsw6%20show%20access%20list.png)
